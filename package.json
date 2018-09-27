@@ -7,8 +7,8 @@
     "lac": "lib/cli.js"
   },
   "scripts": {
-    "build": "babel src -d lib",
-    "start": "node src/cli.js -u ariyankhan46@gmail.com"
+    "build": "node init && babel src -d lib",
+    "start": "node init && node src/cli.js -u ariyankhan46@gmail.com"
   },
   "repository": {
     "type": "git",
